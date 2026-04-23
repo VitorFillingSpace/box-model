@@ -1,0 +1,39 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+p{
+color: blue;
+background-color: lightblue;
+
+}
+a {
+    color: red;
+    background-color: lightcoral;
+}
+h1{
+    width: 50%;
+    color: green;
+    background-color: lightgreen;
+}
+#zezinho{
+    color: lightblue;
+    width: 50%;
+    height: 700px;
+    
+}
+#Isa{
+    color: lightgreen; /*edita a cor da fonte*/
+    margin: 50px; /*espaçamento de caixa para o outro*/
+    padding: 250px; /*espaçamento de conteúdo*/
+    border: solid 13px; /*espaçamento de borda visível*/
+    background-color:gold; /*cor de fundo*/ 
+    font-size: 55px; /*tamanho de fonte*/
+    width: 300px; /*largura de texto*/
+    height: 120px; /*altura de texto*/
+    text-align: 180px; /*alinhamento de texto*/
+}
+#belle{
+    color: lightpink;
+}
